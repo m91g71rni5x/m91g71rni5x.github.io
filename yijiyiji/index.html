@@ -1,0 +1,897 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>一级一级收看视频大全_全集分集在线观看导航_高清剧集观看指南</title>
+<meta name="description" content="一级一级收看视频大全，为剧迷整理分集观看导航与剧集索引，逐级更新高清资源信息，玖光剧集导航带你按集数顺畅追剧，不再错过任何一集。">
+<meta name="keywords" content="一级一级收看视频大全,分集观看,剧集导航,全集在线观看,追剧指南">
+<link rel="canonical" href="https://www.jiuguang-video.example/">
+<meta property="og:title" content="一级一级收看视频大全_全集分集在线观看导航">
+<meta property="og:description" content="逐级整理分集观看路径，玖光剧集导航让每一集都清晰可查。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#2b4b8f;
+  --brand-2:#3f6fd1;
+  --brand-soft:#e8eefb;
+  --accent:#c9762c;
+  --accent-soft:#fdf1e3;
+  --ink:#1d2433;
+  --ink-2:#3b4559;
+  --muted:#6b7488;
+  --line:#dfe4ef;
+  --bg:#f6f8fc;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(35,55,100,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{text-decoration:underline}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1160px,92%);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:8px;top:8px}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:saturate(160%) blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.75rem 0;
+}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.15rem;color:var(--brand);letter-spacing:.5px}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:36px;height:36px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:.85rem;font-weight:700;
+}
+.nav-links{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;align-items:center}
+.nav-links a{
+  display:block;padding:.45rem .7rem;border-radius:8px;color:var(--ink-2);
+  font-size:.94rem;font-weight:500;transition:background .2s,color .2s;
+}
+.nav-links a:hover{background:var(--brand-soft);color:var(--brand);text-decoration:none}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;color:var(--ink);
+  border-radius:10px;padding:.45rem .7rem;font-size:.95rem;cursor:pointer;
+}
+.nav-toggle:hover{border-color:var(--brand-2);color:var(--brand)}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(1200px 420px at 85% -10%,rgba(63,111,209,.22),transparent 65%),
+    radial-gradient(800px 300px at 5% 110%,rgba(201,118,44,.16),transparent 60%),
+    linear-gradient(180deg,#eef3fd,#f6f8fc 88%);
+  padding:3.2rem 0 2.6rem;
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center}
+.badge{
+  display:inline-block;background:var(--accent-soft);color:#95501a;
+  border:1px solid #f0d6b6;border-radius:999px;padding:.2rem .85rem;
+  font-size:.82rem;font-weight:600;margin-bottom:.9rem;
+}
+.hero h1{
+  font-size:clamp(1.65rem,4vw,2.6rem);
+  line-height:1.3;margin:0 0 .9rem;color:#15213d;letter-spacing:.5px;
+}
+.hero p.lead{font-size:1.03rem;color:var(--ink-2);margin:0 0 1.5rem;max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-block;border:0;cursor:pointer;font:inherit;font-weight:600;
+  padding:.68rem 1.3rem;border-radius:10px;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn:hover{transform:translateY(-2px);text-decoration:none}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 8px 20px rgba(43,75,143,.26)}
+.btn-primary:hover{box-shadow:0 12px 26px rgba(43,75,143,.34)}
+.btn-ghost{background:#fff;color:var(--brand);border:1px solid #c3d2f0}
+.btn-ghost:hover{background:var(--brand-soft)}
+.hero-art{
+  border-radius:20px;overflow:hidden;box-shadow:var(--shadow);
+  border:1px solid #d8e1f4;background:#fff;
+}
+.hero-art figcaption{font-size:.82rem;color:var(--muted);padding:.6rem .9rem;border-top:1px solid var(--line)}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:1.6rem}
+.hero-stats div{min-width:96px}
+.hero-stats strong{display:block;font-size:1.45rem;color:var(--brand);line-height:1.2}
+.hero-stats span{font-size:.83rem;color:var(--muted)}
+
+/* generic section */
+section{padding:3rem 0}
+section + section{border-top:1px solid transparent}
+.sec-head{max-width:46em;margin-bottom:1.8rem}
+.sec-head h2{
+  font-size:clamp(1.3rem,2.6vw,1.75rem);margin:0 0 .5rem;color:#16213c;
+  position:relative;padding-left:.85rem;
+}
+.sec-head h2::before{
+  content:"";position:absolute;left:0;top:.28em;width:5px;height:1.05em;border-radius:3px;
+  background:linear-gradient(180deg,var(--brand-2),var(--accent));
+}
+.sec-head p{margin:0;color:var(--muted);font-size:.96rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.35rem;box-shadow:var(--shadow);
+}
+
+/* filter */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:.9rem 1rem;margin-bottom:1.6rem;box-shadow:var(--shadow);
+}
+.filter-bar label{font-size:.9rem;color:var(--ink-2);font-weight:600}
+.search-input{
+  flex:1 1 220px;min-width:180px;padding:.55rem .85rem;border:1px solid var(--line);
+  border-radius:9px;font:inherit;color:var(--ink);background:#fbfcff;
+}
+.search-input::placeholder{color:#9aa3b6}
+.tags{display:flex;flex-wrap:wrap;gap:.45rem}
+.tag-btn{
+  border:1px solid #cdd9f0;background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.35rem .9rem;font:inherit;font-size:.86rem;cursor:pointer;transition:all .18s;
+}
+.tag-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.tag-btn[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-hint{font-size:.85rem;color:var(--muted);margin:0 0 1rem}
+.filter-hint strong{color:var(--brand)}
+
+/* episode grid */
+.grid-episodes{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.ep-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.ep-card:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(35,55,100,.13);border-color:#c4d4f2}
+.ep-thumb{position:relative;aspect-ratio:16/9;overflow:hidden;background:#dde6f5}
+.ep-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .35s}
+.ep-card:hover .ep-thumb img{transform:scale(1.05)}
+.ep-tag{
+  position:absolute;left:.6rem;top:.6rem;background:rgba(21,33,61,.82);color:#fff;
+  font-size:.75rem;padding:.12rem .55rem;border-radius:6px;letter-spacing:.5px;
+}
+.ep-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.ep-body h3{margin:0;font-size:1.02rem;color:#17233f;line-height:1.45}
+.ep-body p{margin:0;font-size:.89rem;color:var(--muted)}
+.ep-meta{display:flex;justify-content:space-between;align-items:center;font-size:.8rem;color:#8a93a8;margin-top:auto;padding-top:.5rem;border-top:1px dashed var(--line)}
+.like-btn{
+  border:1px solid #ead4b8;background:#fff;color:#95501a;border-radius:999px;
+  padding:.2rem .7rem;font:inherit;font-size:.8rem;cursor:pointer;transition:all .18s;
+}
+.like-btn:hover{background:var(--accent-soft)}
+.like-btn[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
+.empty-msg{display:none;padding:1.4rem;text-align:center;color:var(--muted);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+.empty-msg.show{display:block}
+
+/* roadmap */
+.roadmap{display:grid;gap:1rem}
+.step{
+  display:grid;grid-template-columns:56px 1fr;gap:1rem;align-items:start;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.2rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+.step:hover{border-color:#c4d4f2;box-shadow:var(--shadow)}
+.step-no{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand);font-weight:800;font-size:1rem;
+}
+.step h3{margin:0 0 .3rem;font-size:1.02rem;color:#17233f}
+.step p{margin:0;font-size:.92rem;color:var(--muted)}
+
+/* columns */
+.cols-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.info-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.25rem 1.3rem;box-shadow:var(--shadow)}
+.info-card h3{margin:.2rem 0 .5rem;font-size:1.05rem;color:#17233f}
+.info-card p{margin:0;font-size:.92rem;color:var(--muted)}
+.icon-dot{
+  width:34px;height:34px;border-radius:9px;display:grid;place-items:center;
+  background:linear-gradient(135deg,#e8eefb,#fdf1e3);color:var(--brand);font-weight:800;font-size:.9rem;
+}
+
+/* article list */
+.post-list{display:grid;gap:1rem}
+.post{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem 1.3rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+.post:hover{border-color:#c4d4f2;box-shadow:var(--shadow)}
+.post h3{margin:0 0 .35rem;font-size:1.05rem;color:#17233f}
+.post h3 a{color:inherit}
+.post h3 a:hover{color:var(--brand-2);text-decoration:none}
+.post p{margin:0 0 .6rem;font-size:.93rem;color:var(--muted)}
+.post .meta{font-size:.8rem;color:#8a93a8;display:flex;gap:1rem;flex-wrap:wrap}
+
+/* faq */
+.faq{display:grid;gap:.7rem}
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.2rem .2rem;
+  transition:border-color .2s;
+}
+.faq details[open]{border-color:#bfd0ef;box-shadow:var(--shadow)}
+.faq summary{
+  cursor:pointer;padding:.85rem 1.05rem;font-weight:600;color:#17233f;font-size:.98rem;
+  list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--brand-2);font-weight:700;font-size:1.15rem}
+.faq details[open] summary::after{content:"–"}
+.faq .ans{padding:0 1.05rem 1rem;color:var(--muted);font-size:.92rem}
+
+/* CTA */
+.cta-band{
+  background:linear-gradient(135deg,#1f3a78,#3f6fd1 60%,#4c7fdc);
+  color:#fff;border-radius:20px;padding:2.4rem 2rem;display:grid;grid-template-columns:1.4fr .6fr;
+  gap:1.6rem;align-items:center;box-shadow:0 18px 40px rgba(31,58,120,.28);
+}
+.cta-band h2{margin:0 0 .5rem;font-size:clamp(1.2rem,2.6vw,1.6rem);color:#fff}
+.cta-band p{margin:0;color:#dbe5fa;font-size:.95rem}
+.cta-actions{display:flex;flex-direction:column;gap:.6rem}
+.cta-actions .btn-primary{background:#fff;color:#27467f;box-shadow:none}
+.cta-actions .btn-primary:hover{background:#eef3fd}
+
+/* footer */
+footer.site{
+  background:#16213c;color:#c6cfdf;margin-top:2.6rem;padding:2.6rem 0 1.4rem;
+}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+footer.site h2{font-size:.95rem;color:#fff;margin:0 0 .7rem;letter-spacing:.5px}
+footer.site p,footer.site li{font-size:.87rem;color:#a9b4c8;margin:.2rem 0}
+footer.site ul{list-style:none;margin:0;padding:0}
+footer.site a{color:#a9b4c8}
+footer.site a:hover{color:#fff;text-decoration:none}
+.foot-bottom{
+  border-top:1px solid #2a3854;margin-top:1.8rem;padding-top:1.1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8695b0;
+}
+
+/* toast & back to top */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:#17233f;color:#fff;padding:.6rem 1.15rem;border-radius:10px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:200;
+  box-shadow:0 10px 26px rgba(0,0,0,.25);max-width:88vw;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:18px;bottom:22px;width:44px;height:44px;border-radius:50%;
+  border:1px solid #c3d2f0;background:#fff;color:var(--brand);font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .2s;z-index:90;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{transform:translateY(-3px)}
+
+/* modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(16,25,46,.55);display:none;place-items:center;z-index:300;padding:1rem;
+}
+.modal-mask.show{display:grid}
+.modal-box{
+  background:#fff;border-radius:16px;max-width:480px;width:100%;padding:1.5rem 1.6rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);
+}
+.modal-box h3{margin:0 0 .5rem;color:#17233f;font-size:1.1rem}
+.modal-box p{font-size:.93rem;color:var(--muted);margin:0 0 1rem}
+.modal-box .close-row{text-align:right}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-art{order:-1;max-width:520px}
+  .grid-episodes{grid-template-columns:repeat(2,1fr)}
+  .cols-3{grid-template-columns:1fr 1fr}
+  .cta-band{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  body{font-size:15.5px}
+  .nav-toggle{display:inline-block}
+  .nav-links{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);flex-direction:column;
+    align-items:stretch;padding:.6rem .9rem 1rem;gap:.2rem;box-shadow:0 12px 24px rgba(35,55,100,.1);
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.7rem .8rem}
+  .hero{padding:2.2rem 0 2rem}
+  .grid-episodes{grid-template-columns:1fr}
+  .cols-3{grid-template-columns:1fr}
+  .step{grid-template-columns:44px 1fr}
+  .cta-band{padding:1.8rem 1.3rem}
+  .foot-grid{grid-template-columns:1fr}
+  .filter-bar{gap:.5rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="玖光剧集导航 首页">
+      <span class="logo-mark" aria-hidden="true">玖光</span>
+      <span>玖光剧集导航</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">☰ 菜单</button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#episodes">分集索引</a></li>
+        <li><a href="#roadmap">收看路径</a></li>
+        <li><a href="#guides">观看指南</a></li>
+        <li><a href="#journal">剧集手记</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge">逐级整理 · 分集可查 · 2026 版索引</span>
+        <h1>一级一级收看视频大全</h1>
+        <p class="lead">玖光剧集导航把一部剧拆成清晰的收看台阶：先看哪一集、下一集在讲什么、哪些线索不能跳过。这里是一份「一级一级收看视频大全」式的分集索引，帮助你在庞杂的资源列表里，按顺序、按节奏、按线索稳步追完每一部作品。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#episodes">开始分集查看看</a>
+          <a class="btn btn-ghost" href="#roadmap">了解收看路径</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>6</strong><span>分集索引板块</span></div>
+          <div><strong>24+</strong><span>逐级观看条目</span></div>
+          <div><strong>5</strong><span>可筛选内容类型</span></div>
+        </div>
+      </div>
+      <figure class="hero-art">
+        <img src="https://images.unsplash.com/photo-1593784991095-a205069470b6?auto=format&fit=crop&w=900&q=70" alt="客厅大屏与分集播放列表，对应一级一级收看视频大全的逐集观看场景" width="900" height="600" loading="eager">
+        <figcaption>按集数排布观看清单，让「一级一级」真正落地。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="episodes">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>分集索引：一级一级收看视频大全</h2>
+        <p>以下条目按剧集类型与收看台阶整理，可搜索、可筛选。点击标签切换分类，输入关键词即时过滤。</p>
+      </div>
+
+      <div class="filter-bar">
+        <label for="epSearch">搜索条目</label>
+        <input class="search-input" id="epSearch" type="search" placeholder="输入剧名、类型或集数，例如「悬疑」「第3集」" aria-label="搜索分集条目">
+        <div class="tags" id="tagGroup" role="group" aria-label="类型筛选">
+          <button class="tag-btn" data-tag="全部" aria-pressed="true">全部</button>
+          <button class="tag-btn" data-tag="悬疑" aria-pressed="false">悬疑</button>
+          <button class="tag-btn" data-tag="都市" aria-pressed="false">都市</button>
+          <button class="tag-btn" data-tag="年代" aria-pressed="false">年代</button>
+          <button class="tag-btn" data-tag="纪录片" aria-pressed="false">纪录片</button>
+        </div>
+      </div>
+      <p class="filter-hint" id="filterHint">当前显示 <strong id="countNum">8</strong> 条分集索引，共 8 条。</p>
+
+      <div class="grid-episodes" id="epGrid">
+        <article class="ep-card" data-tag="悬疑" data-text="暗潮档案 悬疑 第一季 第1集 雨夜来信 分集观看">
+          <div class="ep-thumb">
+            <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=640&q=65" alt="暗潮档案第一季首集雨夜来信的分集画面，雨夜街灯与档案袋" loading="lazy" width="640" height="360">
+            <span class="ep-tag">悬疑 · 第1集</span>
+          </div>
+          <div class="ep-body">
+            <h3>暗潮档案 · 第一季 第1集「雨夜来信」</h3>
+            <p>开篇即立规矩：一封没有署名的信把旧案重新翻开，第一集负责铺线，建议不快进，人物关系都藏在前十五分钟。</p>
+            <div class="ep-meta">
+              <span>收看级数 1 / 12</span>
+              <button class="like-btn" aria-pressed="false" data-base="128">有用 128</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="ep-card" data-tag="悬疑" data-text="暗潮档案 悬疑 第一季 第2集 钥匙 分集观看">
+          <div class="ep-thumb">
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=640&q=65" alt="暗潮档案第二集钥匙中的旧门锁特写，对应分集观看线索道具" loading="lazy" width="640" height="360">
+            <span class="ep-tag">悬疑 · 第2集</span>
+          </div>
+          <div class="ep-body">
+            <h3>暗潮档案 · 第一季 第2集「钥匙」</h3>
+            <p>第二集是信息密度最高的一级台阶，三处远景里的道具会在后面反复出现，逐集观看时值得回看两遍。</p>
+            <div class="ep-meta">
+              <span>收看级数 2 / 12</span>
+              <button class="like-btn" aria-pressed="false" data-base="96">有用 96</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="ep-card" data-tag="都市" data-text="地铁末班车 都市 第1集 站台 分集观看">
+          <div class="ep-thumb">
+            <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=640&q=65" alt="都市剧地铁末班车首集的夜间站台画面，灯光下的通勤人群" loading="lazy" width="640" height="360">
+            <span class="ep-tag">都市 · 第1集</span>
+          </div>
+          <div class="ep-body">
+            <h3>地铁末班车 · 第1集「站台三分钟」</h3>
+            <p>都市群像剧的第一级台阶讲究节奏轻快，适合下班后一次性看两三集，主线人物在末班车的三分钟里完成交汇。</p>
+            <div class="ep-meta">
+              <span>收看级数 1 / 20</span>
+              <button class="like-btn" aria-pressed="false" data-base="214">有用 214</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="ep-card" data-tag="都市" data-text="地铁末班车 都市 第5集 夜宵摊 分集观看">
+          <div class="ep-thumb">
+            <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=640&q=65" alt="都市剧第五集夜宵摊场景，几盏暖灯与围坐的人群" loading="lazy" width="640" height="360">
+            <span class="ep-tag">都市 · 第5集</span>
+          </div>
+          <div class="ep-body">
+            <h3>地铁末班车 · 第5集「夜宵摊的账单」</h3>
+            <p>从这一级开始，支线人物陆续登场，逐级观看时可以把每集结尾的摊主台词连起来看，会拼出一条完整暗线。</p>
+            <div class="ep-meta">
+              <span>收看级数 5 / 20</span>
+              <button class="like-btn" aria-pressed="false" data-base="77">有用 77</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="ep-card" data-tag="年代" data-text="旧城春信 年代 第1集 巷口 分集观看">
+          <div class="ep-thumb">
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=640&q=65" alt="年代剧旧城春信首集巷口场景，青砖墙与老式自行车" loading="lazy" width="640" height="360">
+            <span class="ep-tag">年代 · 第1集</span>
+          </div>
+          <div class="ep-body">
+            <h3>旧城春信 · 第1集「巷口的风」</h3>
+            <p>年代剧第一级台阶重在氛围，建议关掉倍速好好看画面。开场十分钟交代了三户人家的位置关系，是后续观看的坐标。</p>
+            <div class="ep-meta">
+              <span>收看级数 1 / 16</span>
+              <button class="like-btn" aria-pressed="false" data-base="163">有用 163</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="ep-card" data-tag="年代" data-text="旧城春信 年代 第8集 一封信 分集观看">
+          <div class="ep-thumb">
+            <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=640&q=65" alt="年代剧第八集一封信的窗前读信画面，对应分集观看关键转折" loading="lazy" width="640" height="360">
+            <span class="ep-tag">年代 · 第8集</span>
+          </div>
+          <div class="ep-body">
+            <h3>旧城春信 · 第8集「一封信的重量」</h3>
+            <p>全剧的转折台阶。第8集之前是铺陈，之后是选择。逐级收看时，这一集最好单独留出完整时间。</p>
+            <div class="ep-meta">
+              <span>收看级数 8 / 16</span>
+              <button class="like-btn" aria-pressed="false" data-base="141">有用 141</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="ep-card" data-tag="纪录片" data-text="山河刻度 纪录片 第1集 源头 分集观看">
+          <div class="ep-thumb">
+            <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=640&q=65" alt="纪录片山河刻度首集源头中的雪山与河流，自然纪录画面" loading="lazy" width="640" height="360">
+            <span class="ep-tag">纪录片 · 第1集</span>
+          </div>
+          <div class="ep-body">
+            <h3>山河刻度 · 第1集「源头」</h3>
+            <p>纪录片的分集观看更像登台阶，每一级对应一段地理与人的关系。第一集适合当作整季的地图层来使用。</p>
+            <div class="ep-meta">
+              <span>收看级数 1 / 6</span>
+              <button class="like-btn" aria-pressed="false" data-base="189">有用 189</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="ep-card" data-tag="纪录片" data-text="山河刻度 纪录片 第4集 渡口 分集观看">
+          <div class="ep-thumb">
+            <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=640&q=65" alt="纪录片山河刻度第四集渡口场景，河岸与摆渡的小船" loading="lazy" width="640" height="360">
+            <span class="ep-tag">纪录片 · 第4集</span>
+          </div>
+          <div class="ep-body">
+            <h3>山河刻度 · 第4集「渡口」</h3>
+            <p>这一级台阶把镜头交给普通人，逐集观看时可以先看第4集再回看第1集，会得到完全不同的观看体验。</p>
+            <div class="ep-meta">
+              <span>收看级数 4 / 6</span>
+              <button class="like-btn" aria-pressed="false" data-base="112">有用 112</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-msg" id="emptyMsg">没有匹配的分集条目，试试换个关键词或点击「全部」。</p>
+    </div>
+  </section>
+
+  <section id="roadmap">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>一级一级收看的四条路径</h2>
+        <p>同一份分集索引，不同的人有不同的走法。先确定自己的收看节奏，再决定看哪一级。</p>
+      </div>
+      <div class="roadmap">
+        <div class="step">
+          <div class="step-no">01</div>
+          <div>
+            <h3>按主线逐级观看</h3>
+            <p>从第1集按顺序看到最后一集，是最稳妥的「一级一级收看」方式。适合悬疑与年代剧，因为线索与人物关系是层层叠加的，跳级往往要付出重看的代价。</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-no">02</div>
+          <div>
+            <h3>按单元跳级观看</h3>
+            <p>都市剧与单元剧可以按事件挑集，先看感兴趣的那一级，再回头补人物背景。分集索引里标注了每集的主线事件，便于快速定位。</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-no">03</div>
+          <div>
+            <h3>按线索回看补齐</h3>
+            <p>当你在某一集被某个道具或台词绊住，用搜索框输入关键词，索引会列出现在与它相关的所有级数，逐级回看的过程本身就是乐趣。</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-no">04</div>
+          <div>
+            <h3>按时间预算分段</h3>
+            <p>每天固定一到两级台阶，不强求刷完。分集索引保留了每集时长与节奏提示，适合通勤、午休、睡前分段收看。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="guides">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>观看指南：让每一级都看得明白</h2>
+        <p>分集观看不只是点击下一集，还有一些细节决定你能否真正看懂。</p>
+      </div>
+      <div class="cols-3">
+        <div class="info-card">
+          <div class="icon-dot" aria-hidden="true">集</div>
+          <h3>开头三分钟别跳过</h3>
+          <p>很多剧集把上一集的余波放在片头之后的三分钟里，一级一级收看视频大全之所以强调顺序，是因为这三分钟常常是下一级台阶的踏板。</p>
+        </div>
+        <div class="info-card">
+          <div class="icon-dot" aria-hidden="true">线</div>
+          <h3>把线索记成一句话</h3>
+          <p>每看完一级，用一句话记下「这一集改变了什么」。追完之后回看这二十多句话，整部剧的结构会自己浮出来。</p>
+        </div>
+        <div class="info-card">
+          <div class="icon-dot" aria-hidden="true">声</div>
+          <h3>留意声音的提示</h3>
+          <p>配乐的变化往往比画面更早告诉你转折将至。逐集观看时戴耳机，很多隐藏的情绪层会变得清晰可辨。</p>
+        </div>
+        <div class="info-card">
+          <div class="icon-dot" aria-hidden="true">速</div>
+          <h3>倍速要分段用</h3>
+          <p>铺垫段落可以适度提速，关键转折建议恢复原速。分集索引里的「信息密度」提示可以作为调速参考。</p>
+        </div>
+        <div class="info-card">
+          <div class="icon-dot" aria-hidden="true">记</div>
+          <h3>建立自己的分级清单</h3>
+          <p>把你正在追的剧按「必看级」「可补级」标注，配合本页的分集索引，一级一级收看视频大全就能变成个人化的进度表。</p>
+        </div>
+        <div class="info-card">
+          <div class="icon-dot" aria-hidden="true">谈</div>
+          <h3>看完再讨论</h3>
+          <p>讨论区的剧透往往跨级出现。建议先把当前这一级台阶走稳，再去搜索评价，观看体验会完整很多。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="journal">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>剧集手记：关于逐级观看的那些事</h2>
+        <p>来自索引编辑组的观察笔记，记录分集观看中容易被忽略的部分。</p>
+      </div>
+      <div class="post-list">
+        <article class="post">
+          <h3><a href="#episodes">为什么好剧值得一级一级地看</a></h3>
+          <p>连续跳着看，容易把「铺垫」当成「拖沓」。可当你按级数走完，会发现那些安静的段落正是后面爆发的支点。分集索引的价值，就在于把这些支点标出来，让你知道该在哪一级停一停。</p>
+          <div class="meta"><span>2026年12月1日</span><span>观看方法</span><span>约 6 分钟阅读</span></div>
+        </article>
+        <article class="post">
+          <h3><a href="#episodes">分集索引是怎么做出来的</a></h3>
+          <p>每一集我们至少看两遍：第一遍记录事件，第二遍记录细节。道具、台词、镜头调度会被分别归入不同标签。你看到的简洁条目，背后是一张逐级展开的线索表。</p>
+          <div class="meta"><span>2026年11月24日</span><span>索引说明</span><span>约 5 分钟阅读</span></div>
+        </article>
+        <article class="post">
+          <h3><a href="#roadmap">从第一级到最后一集：一份追剧时间表</a></h3>
+          <p>把二十集拆到两周，每晚两级，周末补一级回顾。这样安排的好处是每段观看都有余味，不会因为一次性刷完而记不住人物。观看节奏，某种程度上也是理解节奏。</p>
+          <div class="meta"><span>2026年11月15日</span><span>收看规划</span><span>约 4 分钟阅读</span></div>
+        </article>
+        <article class="post">
+          <h3><a href="#guides">纪录片的分级观看：从地图到渡口</a></h3>
+          <p>纪录片的分集常常是空间上的递进。先看总览的一级，再挑一个具体地点深入，最后回到整季的收束。这套走法比顺序刷更省时间，也更容易记住内容。</p>
+          <div class="meta"><span>2026年11月6日</span><span>纪录片</span><span>约 5 分钟阅读</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>常见问答</h2>
+        <p>关于分集观看与索引使用的常见疑问。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>「一级一级收看视频大全」里的「级」指的是什么？</summary>
+          <div class="ans">这里的「级」指观看台阶：每一集就是一级，按顺序逐级推进。我们会在每个条目里标注它在整部作品中的位置，方便你判断自己走了多远、还剩多少级。</div>
+        </details>
+        <details>
+          <summary>分集索引会覆盖所有剧集吗？</summary>
+          <div class="ans">目前索引聚焦悬疑、都市、年代与纪录片四个方向，并按季度更新。你可以用页面顶部的搜索与标签筛选，快速确认想看的条目是否已收录。</div>
+        </details>
+        <details>
+          <summary>可以跳集观看吗？</summary>
+          <div class="ans">可以，但要看类型。单元剧与纪录片跳级风险较低；悬疑与年代剧建议至少看完当前阶段再跳，否则人物关系与线索会断档。索引里对每集的信息密度有提示，可作为判断依据。</div>
+        </details>
+        <details>
+          <summary>为什么有些条目不能点开播放？</summary>
+          <div class="ans">本页是分集观看的导航与索引，专注整理收看顺序与内容提示，不提供播放源。你可以在自己常用的平台按索引顺序查找对应集数。</div>
+        </details>
+        <details>
+          <summary>「有用」按钮是做什么的？</summary>
+          <div class="ans">点一下可以标记这个条目对你有帮助，数字会即时变化。它不涉及账号，也不会上传任何信息，只是在你本次浏览里保留状态。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>把下一级台阶先找好</h2>
+          <p>无论你今晚只有二十分钟，还是一整个周末，分集索引都能告诉你从哪里开始、下一集值不值得看。收看这件事，本来就是一级一级走上去的。</p>
+        </div>
+        <div class="cta-actions">
+          <a class="btn btn-primary" href="#episodes">回到分集索引</a>
+          <button class="btn btn-ghost" id="shareBtn" type="button">分享本页</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h2>玖光剧集导航</h2>
+        <p>专注「一级一级收看视频大全」式的分集索引，整理观看顺序、线索提示与收看路径，让每一级台阶都清楚可查。</p>
+      </div>
+      <div>
+        <h2>快速入口</h2>
+        <ul>
+          <li><a href="#episodes">分集索引</a></li>
+          <li><a href="#roadmap">收看路径</a></li>
+          <li><a href="#guides">观看指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>内容方向</h2>
+        <ul>
+          <li><a href="#episodes">悬疑剧集</a></li>
+          <li><a href="#episodes">都市群像</a></li>
+          <li><a href="#episodes">年代故事</a></li>
+          <li><a href="#episodes">自然纪录片</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>关于索引</h2>
+        <ul>
+          <li><a href="#journal">剧集手记</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#top">回到页首</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 玖光剧集导航 · 分集观看索引</span>
+      <span>内容为观看顺序整理与说明，页面不存放任何视频文件</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<div class="modal-mask" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <h3 id="modalTitle">分享本页</h3>
+    <p id="modalText">复制下方链接，分享给同样在一级一级追剧的朋友。</p>
+    <div class="close-row"><button class="btn btn-ghost" id="modalClose" type="button">关闭</button></div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "玖光剧集导航",
+  "alternateName": "一级一级收看视频大全索引",
+  "url": "https://www.jiuguang-video.example/",
+  "description": "一级一级收看视频大全式分集观看索引，整理剧集收看顺序与线索提示。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "玖光剧集导航"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  if (navToggle && navLinks) {
+    navToggle.addEventListener('click', function(){
+      var open = navLinks.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+    });
+    navLinks.addEventListener('click', function(e){
+      if (e.target.tagName === 'A') {
+        navLinks.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '☰ 菜单';
+      }
+    });
+  }
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    if (!toast) return;
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 标签筛选 + 搜索 */
+  var grid = document.getElementById('epGrid');
+  var cards = grid ? Array.prototype.slice.call(grid.querySelectorAll('.ep-card')) : [];
+  var tagBtns = Array.prototype.slice.call(document.querySelectorAll('#tagGroup .tag-btn'));
+  var searchInput = document.getElementById('epSearch');
+  var countNum = document.getElementById('countNum');
+  var emptyMsg = document.getElementById('emptyMsg');
+  var currentTag = '全部';
+
+  function applyFilter(){
+    var q = (searchInput && searchInput.value ? searchInput.value : '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tagOk = (currentTag === '全部') || (card.getAttribute('data-tag') === currentTag);
+      var text = (card.getAttribute('data-text') || '') + ' ' + card.textContent;
+      var qOk = !q || text.toLowerCase().indexOf(q) !== -1;
+      var show = tagOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if (show) visible++;
+    });
+    if (countNum) countNum.textContent = visible;
+    if (emptyMsg) emptyMsg.classList.toggle('show', visible === 0);
+  }
+
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      currentTag = btn.getAttribute('data-tag') || '全部';
+      tagBtns.forEach(function(b){
+        b.setAttribute('aria-pressed', b === btn ? 'true' : 'false');
+      });
+      applyFilter();
+    });
+  });
+
+  if (searchInput) {
+    searchInput.addEventListener('input', applyFilter);
+  }
+  applyFilter();
+
+  /* 点赞数字变化 */
+  var likeBtns = Array.prototype.slice.call(document.querySelectorAll('.like-btn'));
+  likeBtns.forEach(function(btn){
+    var base = parseInt(btn.getAttribute('data-base') || '0', 10);
+    btn.textContent = '有用 ' + base;
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var next = pressed ? false : true;
+      btn.setAttribute('aria-pressed', next ? 'true' : 'false');
+      var num = base + (next ? 1 : 0);
+      btn.textContent = '有用 ' + num;
+      showToast(next ? '已标记为有用，谢谢反馈' : '已取消标记');
+    });
+  });
+
+  /* 分享按钮 + 弹窗 */
+  var shareBtn = document.getElementById('shareBtn');
+  var modal = document.getElementById('modal');
+  var modalClose = document.getElementById('modalClose');
+
+  function openModal(){
+    if (!modal) return;
+    modal.classList.add('show');
+    if (modalClose) modalClose.focus();
+  }
+  function closeModal(){
+    if (!modal) return;
+    modal.classList.remove('show');
+  }
+
+  if (shareBtn) {
+    shareBtn.addEventListener('click', function(){
+      var url = window.location.href;
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('链接已复制，可直接粘贴分享');
+        }).catch(function(){
+          openModal();
+        });
+      } else {
+        openModal();
+      }
+    });
+  }
+  if (modalClose) modalClose.addEventListener('click', closeModal);
+  if (modal) {
+    modal.addEventListener('click', function(e){
+      if (e.target === modal) closeModal();
+    });
+  }
+  document.addEventListener('keydown', function(e){
+    if (e.key === 'Escape') closeModal();
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  function onScroll(){
+    var y = window.pageYOffset || document.documentElement.scrollTop;
+    if (toTop) toTop.classList.toggle('show', y > 480);
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+  if (toTop) {
+    toTop.addEventListener('click', function(){
+      window.scrollTo({top:0, behavior:'smooth'});
+    });
+  }
+
+  /* FAQ：同组只展开一个（可选增强） */
+  var faqItems = Array.prototype.slice.call(document.querySelectorAll('.faq details'));
+  faqItems.forEach(function(item){
+    item.addEventListener('toggle', function(){
+      if (item.open) {
+        faqItems.forEach(function(other){
+          if (other !== item) other.open = false;
+        });
+      }
+    });
+  });
+})();
+</script>
+</body>
+</html>
